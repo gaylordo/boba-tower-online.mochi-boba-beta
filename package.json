@@ -1,0 +1,13 @@
+{
+  "name": "mochi-boba-online",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "predev": "node prepare.mjs",
+    "dev": "wrangler dev --ip 0.0.0.0",
+    "predeploy": "node prepare.mjs",
+    "deploy": "wrangler deploy",
+    "check": "node ../work/check-online-server.mjs"
+  },
+  "devDependencies": {"wrangler": "^4.0.0"}
+}
